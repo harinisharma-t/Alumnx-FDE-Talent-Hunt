@@ -1,0 +1,16 @@
+﻿fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+sqlalchemy
+aiosqlite
+google-genai
+chromadb
+pymupdf
+python-docx
+mcp
+httpx
+python-dotenv
+rapidfuzz
+vaderSentiment
+pytest

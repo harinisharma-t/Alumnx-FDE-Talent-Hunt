@@ -6,6 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.database.connection import create_tables
 from app.database import models
 from app.api.conversations import router as conversations_router
+from app.api.chat import router as chat_router
 
 
 @asynccontextmanager
@@ -33,6 +34,7 @@ app.add_middleware(
 )
 
 app.include_router(conversations_router)
+app.include_router(chat_router)
 
 
 @app.get("/")
@@ -49,3 +51,4 @@ async def health():
         "status": "healthy",
         "application": "Alumnx AI Assistant"
     }
+
